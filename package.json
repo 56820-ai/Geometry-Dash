@@ -19,10 +19,6 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.4.10",
-		"@biomejs/cli-darwin-arm64": "^2.4.10",
-		"@biomejs/cli-darwin-x64": "^2.4.10",
-		"@rollup/rollup-darwin-arm64": "^4.60.1",
-		"@rollup/rollup-darwin-x64": "^4.60.1",
 		"@types/node": "^22.15.3",
 		"@types/pako": "^2.0.4",
 		"comlink": "^4.4.2",
