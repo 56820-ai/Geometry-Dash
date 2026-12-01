@@ -101,6 +101,7 @@ export default defineConfig(({ mode }) => {
 	);
 
 	return {
+		base: "/Geometry-Dash/",
 		publicDir: "geometrydash.com/game",
 		server: { port: 3000 },
 		preview: { port: 3000 },
